@@ -66,7 +66,7 @@ Mức khó chép là nhận định.
 
 ### Kết luận
 
-**Lớp bọc của Canva vừa, vì mẫu đẹp, giao diện và AI tạo bản nháp đang được hãng model làm thay dần, còn kênh người dùng, dữ liệu thương hiệu và quy trình nhóm vẫn bền nhưng từng phần đã có hãng model làm theo và chỉ giữ chặt các đội nhóm hơn là người dùng cá nhân. Kết luận này sai nếu trong 12 tháng tới số người dùng hằng tháng của Canva giảm rõ so với mức 265 triệu công bố tháng 4/2026 do người dùng chuyển sang làm slide, CV ngay trong ô chat của hãng model (khi đó lớp bọc là mỏng).**
+**Lớp bọc của Canva vừa, vì mẫu đẹp, giao diện và AI tạo bản nháp đang được hãng model làm thay dần, còn kênh người dùng, dữ liệu thương hiệu và quy trình nhóm vẫn bền nhưng từng phần đã có hãng model làm theo và chỉ giữ chặt các đội nhóm hơn là người dùng cá nhân. Kết luận này sai nếu đến hết 11/2027 Canva công bố dưới 250 triệu người dùng hằng tháng (tháng 4/2026 là 265 triệu), hoặc một trong ChatGPT, Claude hay Gemini cho nhóm đủ cả ba thứ ngay trong ô chat là lưu bộ nhận diện, cùng sửa và kho mẫu lớn (khi đó lớp bọc là mỏng).**
 
 ## §4. Dự đoán
 
